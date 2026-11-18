@@ -1,0 +1,80 @@
+
+# ==========================================
+# KiCad .gitignore
+# ==========================================
+
+# Local user settings and caches
+*.kicad_prl
+fp-info-cache
+
+# Autosave and temporary files
+*-autosave.*
+*.lck
+*.kicad_pcb.lck
+*.kicad_sch.lck
+_lockfile
+_lockfile.*
+
+# Backup files and directories
+*-backups/
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+*.brd-bak
+*~
+
+# Legacy KiCad rescue files
+*-rescue.lib
+*-rescue.dcm
+*-rescue.pro
+*-cache.lib
+
+# Generated manufacturing files
+*.gbr
+*.gbrjob
+*.drl
+*.pos
+*.rpt
+*.pho
+*.art
+*.d356
+*.ipc
+
+# Release gerbers/drills in gerbers/ are kept on purpose
+!gerbers/
+!gerbers/*
+
+# Generated BOM and netlists
+*.net
+*.xml
+*-bom.csv
+
+# Simulation outputs
+*.raw
+*.log
+*.sim
+*.spiceout
+
+# Generated 3D exports
+*.step
+*.stp
+*.wrl
+
+# ...except project-local 3D models
+!carrier.3dshapes/
+!carrier.3dshapes/*
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor files
+*.swp
+*.swo
+*.tmp
+.vscode/
+.idea/
+
