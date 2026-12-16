@@ -18,13 +18,15 @@ The board has two 2×5 headers, which together carry the Pi header pins the hat 
 | --- | --- | --- |
 | +3V3 | 1 | 3V3 |
 | +5V | 2, 4 | VBUS |
-| SDA | 3 | GPIO2 |
-| SCL | 5 | GPIO4 |
+| SDA | 3 | GPIO12 |
+| SCL | 5 | GPIO10 |
 | GND | 6 | GND |
-| PI_TXD | 8 | GPIO5 |
-| PI_RXD | 10 | GPIO6 |
+| PI_TXD | 8 | GPIO9 |
+| PI_RXD | 10 | GPIO8 |
 | BOOT0 | 38 | GPIO7 |
-| NRST | 40 | GPIO8 |
+| NRST | 40 | GPIO6 |
+
+These are the GPIO numbers printed on the SuperMini itself. **The GPIO labels on the schematic symbol and the PCB footprint in this version are wrong** (the netlist, which connects by pad number, is correct). They will be fixed in v0.2. Until then, go by this table.
 
 Everything else is left unconnected. Reference designators: `J1` is Pi pins 1–10, `J2` is Pi pins 31–40, `U1` is the SuperMini, and `H1`–`H4` are M2.5 mounting holes.
 
